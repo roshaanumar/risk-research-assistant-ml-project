@@ -10,3 +10,9 @@ https://data.ojp.usdoj.gov/Corrections/NII-s-Recidivism-Challenge-Training-Datas
 https://nij.ojp.gov/funding/recidivism-forecasting-challenge
 https://nij.ojp.gov/funding/recidivism-forecasting-challenge-appendix-2-codebook.pdf
 
+4. Presentation: 
+https://github.com/roshaanumar/risk-research-assistant-ml-project/blob/main/Presentation/Risk_Research_Assistant_Presentation.pptx
+
+5. Video:
+
+6: Report:
